@@ -13,7 +13,7 @@
 
 - 📫 Reach out to me by mailing to **harshendrareddy2003@gmail.com**
 
-- 📄 Wanna know about me more? Feel free to go through my resume [Resume View Link](https://drive.google.com/file/d/1NFjnqkb3ed3TXCYmtn2BLupQTyAJWpGS/view?usp=sharing)
+- 📄 Wanna know about me more? Feel free to go through my resume [Resume View Link](https://drive.google.com/file/d/1gS6utCy0v1TTy98otSPp2aTFUDWSYcsM/view)
 
 - ⚡ A Fun Fact is that **I'm also a Free Verse Writer**
 
